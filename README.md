@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Shanto&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20practical%20AI%20tools%20for%20smarter%20work&descAlignY=58&descSize=18" alt="Shanto — Building practical AI tools for smarter work" width="100%" />
+<img src="./banner.svg" alt="Shanto — Building practical AI tools for smarter work" width="100%" />
 
 ### 👋 Hi, I'm Shanto
 
